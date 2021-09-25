@@ -51,9 +51,7 @@ Ejemplo del contenido de un archivo HTML
 
 Los sitios suelen tener configurados por defectos cargar el archivo index.* al momento de consultar una url. Por lo que nuestra página inicial debe llamarse `index.html`.
 
-### Ejemplo 1:
-
-Muestra un página en HTML que escriba la palabra "Hola Mundo" en una etiqueta `<h1>`.
+En el ejemplo 1, se muestra una página en HTML que escriba la palabra "Hola Mundo" en una etiqueta `<h1>`.
 
 ## Generando un layout básico
 
