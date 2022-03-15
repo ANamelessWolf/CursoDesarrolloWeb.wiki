@@ -23,7 +23,7 @@ Ademas de nuestro nombre agreguemos un segundo encabezado con `<h2>` que conteng
 
 En el ejemplo 2, se pueden visualizar los distintos tipos de encabezados. Ahí se ejemplifica como cambia el tamaño de ellos según su importancia.
 
-__*Notas__: 
+__Notas__: 
 
  - El tamaño de los encabezados no es fijo y se puede cambiar con CSS.
  - Por convención no debería haber más de un `<h1>`, por que se refiere al encabezado de máxima importancia del sitio web
