@@ -26,7 +26,7 @@ Las unidades `rem` dependen directamente del elemento raíz de la página, o sea
 
 ## Tamaño con em
 
-Un error muy común es que se piensa que las unidades `em` son directamente relativas al elemento padre, solo es el caso cuando se ha definido el tamaño de fuente en el elemento padre, cuando no haya sido definido el elemento pueda heredar el tamaño fuente de su ancestro, que heredó o defina un tamaño en pixeles o vm, si no lo hay el primer ancestro será la etiqueta `html`.
+Un error muy común es que se piensa que las unidades `em` son directamente relativas al elemento padre, solo es el caso cuando se ha definido el tamaño de fuente en el elemento padre, cuando no haya sido definido el elemento pueda heredar el tamaño fuente de su ancestro, que heredó o defina un tamaño en pixeles, si no lo hay el primer ancestro será la etiqueta `html`.
 
 
 En el ejemplo 4, se muestra un header(`h2`) con tamaños en distintas unidades y se explica como estos fueron calculados.
@@ -50,4 +50,39 @@ body{
 ```
 
 Entonces cuando se use `rem`, usará el valor de `html` y cuando se use `em `se usará el valor del `body` si no se ha definido un tamaño en una etiqueta padre.
+
+
+## Otros tamaños (CSS Units)
+
+Los tamaños se clasifican en tamaños absolutos y relativos.
+
+### Tamaños absolutos
+
+Estos tamaños tienen una longitud fija. Estos tamaños no se recomiendan cuando se diseña para múltiples dispositivos por la variación entre la resolución y el tamaño de pantalla.
+
+Sin embargo para un layout fijo como de impresión son ideales.
+
+|Unidad	| Descripción |
+|--|---|
+|cm	|Centimetros|
+|mm	|Millimetros|
+|in	|pulgadas (1 in = 96px = 2.54cm)|
+|pt	|puntos (1pt = 1/72 of 1in) |
+|pc	|picas (1pc = 12 pt) |
+
+Como se menciona anteriormente los Pixeles (px) dependen de la resolución. Así que para un dispositivo de baja resolución un `pixel` equivale a un punto, y para un dispositivo con alta resolución 1px implica múltiples puntos.
+
+### Tamaños relativos
+
+Estos tamaños dependen de una propiedad, son recomendados por que permiten rende-rizar un visor con distintos tamaños y una misma unidad.
+
+|Unidad	| Descripción |
+|--|---|
+|ex| Realativo a la x-altura de la fuente casi no se usa|
+|ch| El tamaño es relativo al tamaño cero |
+|vw| Equivale al 1% del ancho del puerto de vista |
+|vh| Equivale al 1% del alto del puerto de vista |	
+|vmin| Equivale al 1% de la mínima dimensión del puerto de vista | 
+|vmax| Equivale al 1% de la máxima dimensión del puerto de vista | 
+|%| Relativo al elemento padre |
 
