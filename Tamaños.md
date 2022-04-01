@@ -15,3 +15,13 @@ El tamaño en pantalla `pixeles` se basa en la resolución del monitor. Por ejem
 Esto quiere decir que sin importar el tamaño del monitor mientras guarde la misma resolución siempre será de un 2.5%. 
 
 Ya no es tan recomendado utilizar esta medida, por que ahora existen distintas pantallas que comparten resolución y tienen tamaños muy distintos. Por ejemplo un reloj, un celular, una tableta o una televisión.
+
+## Unidades relativas
+
+Las unidades relativas que se usan actualmente son `rem` y `em`. Se basan en dependencias, nos permiten adaptar su tamaño respecto a distintos elementos HTML.
+
+## Tamaño con rem
+
+Las unidades `rem` dependen directamente del elemento raíz de la página, o sea del tamaño de fuente del elemento `<html>`. Dicho tamaño se multiplica por el número que se está usando en la unidad `rem`.
+
+Ejemplo, si la etiqueta html tiene un tamaño de fuente 16px (tamaño por defecto), 10rem equivaldrían a 10*16px=160px. Así que, si se utiliza 1rem siempre será equivalente al tamaño definido en la etiqueta.
