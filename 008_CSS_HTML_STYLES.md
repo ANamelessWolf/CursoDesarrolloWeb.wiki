@@ -1,3 +1,5 @@
+# Etiquetas HTML para estilo
+
 En esta sección se definen las etiquetas HTML que tiene como característica agregar un estilo a un contenido HTML o agrupar un contenido HTML para modificar su contenido.
 
 ## Etiqueta </span>
