@@ -12,4 +12,4 @@
 
 * [Introducción](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/007_CSS)
 * [Tamaños CSS Units](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02-Anexos)
-* [Anexos](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02-Anexos)
+* [Anexos](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02_Anexo_CSS_Basics)
