@@ -24,4 +24,12 @@ Las unidades relativas que se usan actualmente son `rem` y `em`. Se basan en dep
 
 Las unidades `rem` dependen directamente del elemento raíz de la página, o sea del tamaño de fuente del elemento `<html>`. Dicho tamaño se multiplica por el número que se está usando en la unidad `rem`.
 
-Ejemplo, si la etiqueta html tiene un tamaño de fuente 16px (tamaño por defecto), 10rem equivaldrían a 10*16px=160px. Así que, si se utiliza 1rem siempre será equivalente al tamaño definido en la etiqueta.
+## Tamaño con em
+
+Un error muy común es que se piensa que las unidades `em` son directamente relativas al elemento padre, solo es el caso cuando se ha definido el tamaño de fuente en el elemento padre, cuando no haya sido definido el elemento pueda heredar el tamaño fuente de su ancestro, que heredó o defina un tamaño en pixeles o vm, si no lo hay el primer ancestro será la etiqueta `html`.
+
+
+En el ejemplo 4, se muestra un header(`h2`) con tamaños en distintas unidades y se explica como estos fueron calculados.
+
+
+
