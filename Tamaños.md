@@ -22,7 +22,7 @@ Las unidades relativas que se usan actualmente son `rem` y `em`. Se basan en dep
 
 ## Tamaño con rem
 
-Las unidades `rem` dependen directamente del elemento raíz de la página, o sea del tamaño de fuente del elemento `<html>`. Dicho tamaño se multiplica por el número que se está usando en la unidad `rem`.
+Las unidades `rem` dependen directamente del elemento raíz de la página, o sea del tamaño de fuente del elemento `<html>`. Dicho tamaño se multiplica por el número que se está usando en la unidad `rem`. Se pueden realizar los cálculos de tamaño. usando la siguiente [calculadora](https://nekocalc.com/px-to-rem-converter). 
 
 ## Tamaño con em
 
@@ -31,5 +31,23 @@ Un error muy común es que se piensa que las unidades `em` son directamente rela
 
 En el ejemplo 4, se muestra un header(`h2`) con tamaños en distintas unidades y se explica como estos fueron calculados.
 
+## Recomendaciones
 
+Para manejar los tamaños de fuente con `rem` existe un tamaño recomendado para el `html` que consiste en definir lo con el siguiente código.
+
+```css
+html{
+  font-size:62.5%
+}
+```
+
+Y dejar el valor que tenía el `html` para el `body`.
+
+```css
+body{
+  font-size:16px;
+}
+```
+
+Entonces cuando se use `rem`, usará el valor de `html` y cuando se use `em `se usará el valor del `body` si no se ha definido un tamaño en una etiqueta padre.
 
