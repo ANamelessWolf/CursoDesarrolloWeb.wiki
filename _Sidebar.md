@@ -11,5 +11,6 @@
 ## CSS Basics
 
 * [Introducción](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/007_CSS)
-* [Tamaños CSS Units](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02-Anexos)
+* [Etiquetas de estilo HTML](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/008_CSS_HTML_STYLES)
+* [Tamaños CSS Units](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/009_CSS_Units)
 * [Anexos](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02_Anexo_CSS_Basics)
