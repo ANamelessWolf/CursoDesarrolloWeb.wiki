@@ -4,11 +4,11 @@ La especificidad es la manera mediante la cual los navegadores deciden qué valo
 
 A continuación mencionare un conjunto de reglas de cargado.
 
-1- Cuando todos los elementos tienen la misma especificidad el orden de carga, será del inicio del documento hacia el final de la hoja de estilo.
-2- Cuando una propiedad se define dos veces para el mismo elemento la regla que tendrá efecto será la última en aparecer en la hoja de estilo.
-3- Las reglas para un mismo elemento son acumulables, lo que significa en cascada
-4- Si la especificidad de un elemento es mayor tendrá prioridad sin importar su orden en el documento. 
-5- Si una propiedad declara la palabra `!mportant` después de asignarle un valor a una propiedad, tendrá la prioridad máxima.
+1. Cuando todos los elementos tienen la misma especificidad el orden de carga, será del inicio del documento hacia el final de la hoja de estilo.
+2. Cuando una propiedad se define dos veces para el mismo elemento la regla que tendrá efecto será la última en aparecer en la hoja de estilo.
+3. Las reglas para un mismo elemento son acumulables, lo que significa en cascada
+4. Si la especificidad de un elemento es mayor tendrá prioridad sin importar su orden en el documento. 
+5. Si una propiedad declara la palabra `!mportant` después de asignarle un valor a una propiedad, tendrá la prioridad máxima.
 
 **Ejemplo**: A continuación mostraremos ejemplos aplicando estas reglas.
 
