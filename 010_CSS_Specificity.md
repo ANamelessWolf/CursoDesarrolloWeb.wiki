@@ -1,6 +1,6 @@
 # Especificidad
 
-Se refiere a que tan especifica es una regla que se va a cargar en el documento HTML.
+La especificidad es la manera mediante la cual los navegadores deciden qué valores de una propiedad CSS son más relevantes para un elemento y cuales serán aplicados. La especificidad está basada en las reglas de coincidencia que están compuestas por diferentes tipos de selectores CSS.
 
 A continuación mencionare un conjunto de reglas de cargado.
 
