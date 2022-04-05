@@ -176,7 +176,7 @@ La siguiente sección contiene una lista completa de propiedades estándar perte
 
 ## Pseudo Clases
 
-|Selector|Example|Example description|
+|Selector|Ejemplo|Descripción del ejemplo|
 |--|--|--|
 |:active|a:active|Selecciona el link activo|
 |:checked|input:checked|Selecciona cada elemento checked del elemento `<input>`|
@@ -212,7 +212,7 @@ La siguiente sección contiene una lista completa de propiedades estándar perte
 
 ## Pseudo Elementos
 
-|Selector|Example|Example description|
+|Selector|Ejemplo|Descripción del ejemplo|
 |--|--|--|
 |::after|p::after|Inserta contenido despues de cada `<p>`|
 |::before|p::before|Inserta contenido antes de cada `<p>`|
