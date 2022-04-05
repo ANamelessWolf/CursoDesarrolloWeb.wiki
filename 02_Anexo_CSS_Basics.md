@@ -173,3 +173,49 @@ La siguiente sección contiene una lista completa de propiedades estándar perte
 |word-spacing|Establece el espacio entre palabras.|
 |word-wrap |Especifica si se deben dividir las palabras cuando el contenido desborda los límites de su contenedor.|
 |z-index|Especifica un orden de estratificación o apilamiento para los elementos posicionados.|
+
+## Pseudo Clases
+
+|Selector|Example|Example description|
+|--|--|--|
+|:active|a:active|Selecciona el link activo|
+|:checked|input:checked|Selecciona cada elemento checked del elemento `<input>`|
+|:disabled|input:disabled|Selecciona cada elemento `<input>` deshabilitado |
+|:empty|p:empty|Selecciona cada elemento `<p>` que no tiene hijos|
+|:enabled|input:enabled|Selecciona cada elemento `<input>` habilitado|
+|:first-child|p:first-child|Selecciona cada elemento `<p>` que es el primer hijo de su padre|
+|:first-of-type|p:first-of-type|Selecciona cada elemento `<p>` que es de tipo `<p>` y es el primer hijo de su padre|
+|:focus|input:focus|Selecciona el elemento `<input>` que tiene focus|
+|:hover|a:hover|Selecciona los links cuando el mouse se posiciona encima|
+|:in-range|input:in-range|Selecciona el elemento `<input>` en un rango especifico|
+|:invalid|input:invalid|Selecciona todos los elementos `<input>` con valores incorrectos|
+|:lang(language)|p:lang(it)|Selecciona cada `<p>` con  attribute lang que tiene un valor que comienza con "it"|
+|:last-child|p:last-child|Selecciona cada `<p>` que es el último hijo del padre|
+|:last-of-type|p:last-of-type|Selecciona cada elemento `<p>` que es de tipo `<p>` y que es el último hijo de su padre|
+|:link|a:link|Selecciona los links no visitados|
+|:not(selector)|:not(p)|Selecciona cada element que no es un `<p>`|
+|:nth-child(n)|p:nth-child(2)|Selecciona cada `<p>` que es el segundo hijo de su padre|
+|:nth-last-child(n)|p:nth-last-child(2)|Selecciona cada `<p>` elemento que es el segundo hijo contando a partir del último hijo|
+|:nth-last-of-type(n)|p:nth-last-of-type(2)|Selecciona cada `<p>` elemento que es el segundo `<p>` contando a partir del último hijo|
+|:nth-of-type(n)|p:nth-of-type(2)|Selecciona cada `<p>` que sea el segundo hijo de tipo `<p>`|
+|:only-of-type|p:only-of-type|Selecciona cada `<p>` que es de tipo `<p>`|
+|:only-child|p:only-child|Selecciona cada `<p>` que es hijo único|
+|:optional|input:optional|Selecciona los elementos `<input>` que no incluyen el attributo "required"|
+|:out-of-range|input:out-of-range|Selecciona los elementos `<input>` que tienen valores fuera de rango|
+|:read-only|input:read-only|Selecciona los elementos `<input>` que incluyen el attributo "readonly"|
+|:read-write|input:read-write|Selecciona los elementos `<input>` que no incluyen el attributo "readonly"|
+|:required|input:required|Selecciona los elementos `<input>` que incluyen el attributo "required"|
+|:root|root|Selecciona la raiz del documento HTML|
+|:target|#news:target|Selecciona los elementos con Id news|
+|:valid|input:valid|Selecciona todos los elementos `<input>` con valores válidos|
+|:visited|a:visited|Selecciona todos los links visitados|
+
+## Pseudo Elementos
+
+|Selector|Example|Example description|
+|--|--|--|
+|::after|p::after|Inserta contenido despues de cada `<p>`|
+|::before|p::before|Inserta contenido antes de cada `<p>`|
+|::first-letter|p::first-letter|Selecciona la primera letra de cada `<p>`|
+|::first-line|p::first-line|Selecciona la primera línea de cada `<p>`|
+|::selection|p::selection|Selecciona la porción del elemento que se encuentra seleccionado por el usuario|
