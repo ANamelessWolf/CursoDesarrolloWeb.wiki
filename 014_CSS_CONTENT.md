@@ -2,6 +2,10 @@
 
 En esta sección se explicará las distintas formas de acomodar un contenido HTML con CSS
 
+## _Margin_ vs _Padding_
+
+El `margin` agrega espacio de donde termina el elemento hacia afuera. El `padding` expande el contenido del elemento de donde termina el elemento hacia adentro.
+
 ## _Display_
 
 Para distribuir el contenido CSS utiliza una propiedad llamada display, los más comunes son `block` y `inline`. Cabe destacar que todos los elementos HTML ya tendrán un valor por defecto en el _display_ {`block` ó `inline`}. 
@@ -18,7 +22,7 @@ Los elementos se colocan uno debajo del otro, como si fuesen bloques apilados, c
 
 Los elementos se colocan en fila y una vez que se llega al final de la pantalla se salta a la siguiente línea.
 
-### `display:flexbox'
+### `display:flex`
 
 Permite distribuir el contenido de los hijos en cajas iguales, por ejemplo para distribuir el contenido de manera equitativa se utiliza la propiedad  `justify-content`.
 
@@ -29,9 +33,30 @@ Ejemplo para distribuir el contenido con espacios iguales usamos
     justify-content: space-between;
 ```
 
-## _Margin_ vs _Padding_
+Cuando se use `flex` se debe pensar en un diseño unidimensional, para contenido que va de izquierda a derecha o de abajo hacía arriba, cuando se piense en un diseño bidimensional se recomienda usar el `display:grid`
 
-El `margin` agrega espacio de donde termina el elemento hacia afuera. El `padding` expande el contenido del elemento de donde termina el elemento hacia adentro.
+Para distribuir el contenido en horizontal usaremos la propiedad `row` y `row-reverse` y para distribuir de manera vertical usaremos `column` y `column-reverse`.
+
+```css
+    /*Horizontal*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /*Vertical*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+```
+
+Para alinear o centrar el contenido, por ejemplo cuando el contenido va de arriba hacia abajo podemos usar la propiedad `align-items`.
+
+```css
+    /*Centrado*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+```
 
 
 
