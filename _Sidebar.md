@@ -16,6 +16,6 @@
 * [Especificidad](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/010_CSS_Specificity)
 * [Colores](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/011_CSS_Colors)
 * [Fuentes](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/012_CSS_Fonts)
-* [Contenido](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/014_CSS_Display)
+* [Contenido](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/014_CSS_Content)
 * [Otras librerías](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/013_Librerias_CSS)
 * [Anexos](https://github.com/ANamelessWolf/CursoDesarrolloWeb/wiki/02_Anexo_CSS_Basics)
