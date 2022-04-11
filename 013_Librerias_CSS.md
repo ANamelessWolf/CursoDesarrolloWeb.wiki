@@ -4,8 +4,10 @@ Existen librerías que ayudan a tener un diseño más uniforme, como [Normalize.
 
 ## Normalize CSS
 
-Como su nombre lo indica lo que busca esta librería es normalizar el diseño para que el contenido con un mismo HTML se vea idéntico en distintos dispositivos como un monitor o un dispositivo móvil.
+Como su nombre lo indica lo que busca esta librería es normalizar el diseño para que el contenido utilice un mismo estilo y se vea idéntico en distintos dispositivos como un monitor o un dispositivo móvil.
 
-Para usarlo solo basta con descargarlo de la URL y crear alojarlo en nuestro sitio web para no depender de nuevas versiones.
+Para usarlo solo basta con descargarlo y alojarlo en nuestro sitio web.
+
+
 
 
